@@ -6,6 +6,8 @@
 
 </div>
 
+**[Portfolio](https://studywithremoon.github.io/pf-q7m2x9k4/) · [All my sites](https://studywithremoon.github.io/sites/) · [CV](https://studywithremoon.github.io/cv/)**
+
 ---
 
 ## About me
@@ -19,6 +21,7 @@
 
 | Project | What it is | Live |
 | --- | --- | --- |
+| **Portfolio** | Every site I built, how I work, and the prices | [Open](https://studywithremoon.github.io/pf-q7m2x9k4/) |
 | **CodeWithRemoon** | A complete, free programming course in Arabic: C++, OOP, algorithms and databases, with interactive lessons, flashcards, quizzes and a completion certificate with a verification code | [Open](https://studywithremoon.github.io/codewithremoon/) |
 | **Rafeeq** | A study-companion app you can install on your phone: import your PDFs, extract text with OCR in Arabic and English, and keep everything organized | [Open](https://studywithremoon.github.io/rafeeq/) |
 | **Premium Business Templates** | Five ready-made website templates for small businesses: gym, salon, sweets shop, accounting office and travel agency | [Open](https://studywithremoon.github.io/demo-premium/) |
